@@ -1861,7 +1861,7 @@ DETAILED ANALYSIS:
           </div>
           <h1 className="tool-hero-h1">
             Free On-Page SEO Checker<br />
-            <span>Analyze 150+ Ranking Factors on Any Page</span>
+            <span>Check the SEO Score of Any Page or Article</span>
           </h1>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', marginTop: '1.75rem' }}>
             {['150+ SEO Factors', 'Core Web Vitals', 'Competitor Compare', 'Score History', '100% Free'].map(pill => (
@@ -1895,7 +1895,7 @@ DETAILED ANALYSIS:
             </div>
 
             <h2 className="tool-box-heading">Free Website Page SEO Checker</h2>
-            <p className="tool-box-sub">Enter an URL address and get a Free Website Analysis!</p>
+            <p className="tool-box-sub">Enter the URL of any page or blog article to get its SEO score out of 100.</p>
 
             {/* URL and Keyword Inputs */}
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', marginBottom: '1.25rem' }}>
@@ -2559,6 +2559,31 @@ DETAILED ANALYSIS:
         </div>
       </section>
 
+      {/* ── CHECK PAGE / ARTICLE SEO SCORE ── */}
+      <section className="prose-section section">
+        <div className="section-container">
+          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1.4fr', gap: '4rem', alignItems: 'start' }}>
+            <div>
+              <div className="eyebrow">Page and Article Checks</div>
+              <h2 className="s-title" style={{ marginTop: '0.75rem', marginBottom: 0 }}>
+                How to Check the <span className="blue">SEO Score of a Page or Article</span>
+              </h2>
+            </div>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem', paddingTop: '0.25rem' }}>
+              <p style={{ fontSize: '0.95rem', color: 'var(--gray-5)', lineHeight: 1.8, margin: 0 }}>
+                Paste the URL of any live page or blog article into the checker above. The tool reads the page as it is published and returns an <strong style={{ color: 'var(--ink)' }}>overall SEO score out of 100</strong>, plus a separate score for each of 12 categories, including content quality, technical SEO, on-page elements, content structure, user experience and security. Together they cover checks such as title tags, meta description, headings, images, links, structured data and Core Web Vitals from Google PageSpeed.
+              </p>
+              <p style={{ fontSize: '0.95rem', color: 'var(--gray-5)', lineHeight: 1.8, margin: 0 }}>
+                A score of 80 or more earns an A grade. Between 60 and 79 means the basics are in place but some checks fail. Below 60, start with the critical issues shown in red, then work through the warnings.
+              </p>
+              <p style={{ fontSize: '0.95rem', color: 'var(--gray-5)', lineHeight: 1.8, margin: 0 }}>
+                <strong style={{ color: 'var(--ink)' }}>Checking a blog article before you publish:</strong> run the check on a preview or staging URL that opens without a login, and add the article&apos;s target keyword. The report then shows whether the keyword appears in the title, meta description, H1, subheadings, image alt text and link text. Re-run the check after publishing; the tool remembers your last score for each URL so you can see whether your fixes moved it.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ── WHAT IS ON-PAGE SEO ── */}
       <section className="features-section section">
         <div className="section-container">
@@ -2591,7 +2616,7 @@ DETAILED ANALYSIS:
           </div>
           <div className="prose-callout" style={{ marginTop: '2.5rem' }}>
             <p className="prose-callout-title">Why It Matters</p>
-            <p>Proper on-page SEO can improve your search rankings by 25–50% and significantly boost organic traffic, user engagement, and conversion rates.</p>
+            <p>On-page SEO is the part of SEO you fully control. Clear titles, headings, content and internal links help search engines understand a page and help readers act on it.</p>
           </div>
         </div>
       </section>
@@ -2831,7 +2856,7 @@ DETAILED ANALYSIS:
           <div style={{ marginTop: '3rem' }}>
             <div className="prose-callout">
               <p className="prose-callout-title">Why These Factors Matter</p>
-              <p>Google uses over 200 ranking factors to determine search positions. Our tool analyzes the most critical on-page elements that directly impact your rankings. From technical fundamentals like HTTPS and Core Web Vitals to content quality signals and user experience indicators, each factor contributes to your overall SEO success. By addressing these elements systematically, you can achieve <strong>25-50% improvement in search rankings</strong> and significantly boost organic traffic, user engagement, and conversion rates.</p>
+              <p>Google uses over 200 ranking factors to determine search positions. Our tool analyzes the most critical on-page elements that directly impact your rankings. From technical fundamentals like HTTPS and Core Web Vitals to content quality signals and user experience indicators, each factor contributes to your overall SEO success. Fixing these elements systematically removes the on-page issues that hold a page back.</p>
             </div>
           </div>
         </div>
@@ -3053,7 +3078,7 @@ DETAILED ANALYSIS:
             {[
               {
                 title: 'Keyword Placement',
-                desc: 'Checks if your target keyword appears in critical SEO locations including the title tag, meta description, H1 heading, first paragraph, URL, and image alt text.',
+                desc: 'Checks if your target keyword appears in critical SEO locations including the title tag, meta description, H1, H2 to H6 subheadings, image alt text and link text.',
                 paths: ['M9 11l3 3L22 4', 'M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11']
               },
               {
@@ -3120,7 +3145,15 @@ DETAILED ANALYSIS:
             {[
               {
                 q: 'What is on-page SEO and why does it matter?',
-                a: 'On-page SEO refers to all optimization techniques applied directly on your website pages to improve search engine rankings. This includes optimizing content, HTML tags, images, internal links, URL structure, and technical elements. Unlike off-page SEO (backlinks, social signals), on-page factors are completely within your control. Studies show that proper on-page optimization can improve rankings by 25–50% and significantly increase organic traffic, making it one of the most cost-effective SEO strategies available.'
+                a: 'On-page SEO refers to all optimization techniques applied directly on your website pages to improve search engine rankings. This includes optimizing content, HTML tags, images, internal links, URL structure, and technical elements. Unlike off-page SEO (backlinks, social signals), on-page factors are completely within your control. That makes it one of the most cost-effective places to start.'
+              },
+              {
+                q: 'How do I check the SEO score of a page?',
+                a: 'Paste the page URL into the checker above and click Analyze. The tool fetches the live page, runs 150+ checks and gives an overall SEO score out of 100, plus a score for each of 12 categories, such as content quality, technical SEO, on-page elements and performance. Those categories cover checks like title tags, headings, images, links and Core Web Vitals. Scores of 80 or more earn an A grade; anything below 60 points to issues worth fixing first.'
+              },
+              {
+                q: 'Can I check the SEO of a blog article before it goes live?',
+                a: "Yes, as long as the article has a publicly reachable URL, such as a preview or staging link that is not behind a login. The checker cannot read drafts inside a CMS editor. Add the article's target keyword to also check keyword placement in the title, meta description, headings and image alt text, then re-run the check after publishing."
               },
               {
                 q: 'Is this on-page SEO analyzer completely free?',

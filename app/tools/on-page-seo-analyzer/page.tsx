@@ -2,15 +2,15 @@ import { Metadata } from 'next'
 import OnPageSEOAnalyzerClient from './OnPageSEOAnalyzerClient'
 
 export const metadata: Metadata = {
-  title: 'Free On-Page SEO Checker — Analyze 150+ Ranking Factors | SEOShouts',
-  description: 'Run a free on-page SEO check on any URL. Audits 150+ factors — title tags, headings, content, and Core Web Vitals from Google PageSpeed — with step-by-step fixes. No signup.',
-  keywords: 'on-page SEO checker, on-page SEO analyzer, website SEO audit, SEO analysis tool, Core Web Vitals, technical SEO, content optimization, free SEO checker',
+  title: 'Free Page SEO Checker: Check Any Page or Article SEO Score | SEOShouts',
+  description: 'Check the SEO score of any page or blog article for free. Get a score out of 100 across 150+ factors, including title tags, headings, content and Core Web Vitals, with step-by-step fixes. No signup.',
+  keywords: 'page SEO checker, SEO score checker, article SEO checker, on-page SEO checker, on-page SEO analyzer, website SEO audit, SEO analysis tool, Core Web Vitals, technical SEO, content optimization, free SEO checker',
   metadataBase: new URL('https://seoshouts.com'),
   alternates: {
     canonical: 'https://seoshouts.com/tools/on-page-seo-analyzer/',
   },
   openGraph: {
-    title: 'Free On-Page SEO Checker — Analyze 150+ Ranking Factors',
+    title: 'Free Page SEO Checker: Check Any Page or Article SEO Score',
     description: 'Audit any page against 150+ SEO factors with real Google PageSpeed data and step-by-step fixes. Free, instant, no signup.',
     url: 'https://seoshouts.com/tools/on-page-seo-analyzer/',
     siteName: 'SEOShouts',
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Free On-Page SEO Checker — Analyze 150+ Ranking Factors',
+    title: 'Free Page SEO Checker: Check Any Page or Article SEO Score',
     description: 'Audit any page against 150+ SEO factors with real Google PageSpeed data and step-by-step fixes. Free, instant, no signup.',
   },
   robots: {
@@ -80,7 +80,7 @@ export default function OnPageSEOAnalyzer() {
             ],
             "softwareVersion": "2.0",
             "datePublished": "2024-01-01",
-            "dateModified": "2026-07-02"
+            "dateModified": "2026-12-06"
           })
         }}
       />
@@ -98,7 +98,23 @@ export default function OnPageSEOAnalyzer() {
                 "name": "What is on-page SEO and why does it matter?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "On-page SEO refers to all optimization techniques applied directly on your website pages to improve search engine rankings. This includes optimizing content, HTML tags, images, internal links, URL structure, and technical elements. Unlike off-page SEO (backlinks, social signals), on-page factors are completely within your control. Proper on-page optimization can improve rankings by 25-50% and significantly increase organic traffic."
+                  "text": "On-page SEO refers to all optimization techniques applied directly on your website pages to improve search engine rankings. This includes optimizing content, HTML tags, images, internal links, URL structure, and technical elements. Unlike off-page SEO (backlinks, social signals), on-page factors are completely within your control."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I check the SEO score of a page?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Paste the page URL into the checker above and click Analyze. The tool fetches the live page, runs 150+ checks and gives an overall SEO score out of 100, plus a score for each of 12 categories, such as content quality, technical SEO, on-page elements and performance. Those categories cover checks like title tags, headings, images, links and Core Web Vitals. Scores of 80 or more earn an A grade; anything below 60 points to issues worth fixing first."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I check the SEO of a blog article before it goes live?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes, as long as the article has a publicly reachable URL, such as a preview or staging link that is not behind a login. The checker cannot read drafts inside a CMS editor. Add the article's target keyword to also check keyword placement in the title, meta description, headings and image alt text, then re-run the check after publishing."
                 }
               },
               {
