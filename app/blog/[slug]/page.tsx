@@ -429,6 +429,14 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
           )}
           <div dangerouslySetInnerHTML={{ __html: sanitizeHTML(article.content) }} />
 
+          {/* ponytail: Google favorites deeplink (no publisher.js script); swap to <div google-favorites-btn> if we want Google's styled button */}
+          <p style={{ marginTop: '2rem', fontSize: '0.95rem' }}>
+            See more SEOShouts guides in Google Search:{' '}
+            <a href="https://www.google.com/preferences/favorites?q=seoshouts.com" target="_blank" rel="noopener">
+              Add SEOShouts to your Google favorites
+            </a>
+          </p>
+
           {/* Inline Newsletter */}
           <div style={{ marginTop: '2.5rem' }}>
             <BlogNewsletterForm />
